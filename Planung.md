@@ -7,7 +7,9 @@ Die App soll die wichtigsten Informationen anzeigen, die man braucht, wenn man m
 # Technologien/APIs
 ### Technologien
 .NET
+Frontend: Blazor WebAssembly
+Falls Backend nötig: ASP.NET Web Api
 
 ### APIs
-* TomTom Traffic API
+* [TomTom Traffic API](https://developer.tomtom.com/traffic-api#)
 * Irgendeine Wetter API
