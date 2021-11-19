@@ -5,3 +5,9 @@ Die App soll die wichtigsten Informationen anzeigen, die man braucht, wenn man m
 * Beispiel 2: Sie zeigt Staumeldungen passend zum gewählten Ausflug an.
 
 # Technologien/APIs
+### Technologien
+.NET
+
+### APIs
+* TomTom Traffic API
+* Irgendeine Wetter API
