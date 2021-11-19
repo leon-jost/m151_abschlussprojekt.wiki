@@ -8,6 +8,7 @@ Die App soll die wichtigsten Informationen anzeigen, die man braucht, wenn man m
 ### Technologien
 .NET
 Frontend: Blazor WebAssembly
+
 Falls Backend nötig: ASP.NET Web Api
 
 ### APIs
