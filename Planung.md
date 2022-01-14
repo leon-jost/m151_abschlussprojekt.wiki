@@ -13,5 +13,5 @@ Falls Backend nötig: ASP.NET Web Api
 
 ### APIs
 * [TomTom Traffic API](https://developer.tomtom.com/traffic-api#)
-* OpenWeather API
-* Google Maps API
+* [OpenWeather API](https://openweathermap.org/api/one-call-api)
+* [Google Maps API](https://developers.google.com/maps/documentation/embed/get-started)
